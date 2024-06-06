@@ -3,7 +3,7 @@
 - [Installation](Getting-Started-Installation.md)
 
 ## Guides
-- [Admin Guide](Guides-Admin-Guide.md)
+- [Guide](Guides-Admin-Guide.md)
 
 ## Tutorials
 - [Folder Structure](Folder-Structure.md)
