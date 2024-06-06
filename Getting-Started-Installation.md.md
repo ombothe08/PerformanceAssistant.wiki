@@ -10,10 +10,10 @@ git clone https://github.com/ombothe08/PerformanceAssistant.git
 `````
 
 ## To run this application, follow these steps:
-1. Navigate to the `/PerformanceAssistant/src` directory and run the following command to install Vite:
+1. Navigate to the `/PerformanceAssistant/` directory and run the following command :
 
     ```bash
-    npm install vite
+    npm i
     ```
 
 2. Next, navigate to the `/Performance/server` directory and install the necessary dependencies by running:
