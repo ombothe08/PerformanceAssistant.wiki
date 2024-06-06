@@ -24,4 +24,3 @@ git clone https://github.com/ombothe08/PerformanceAssistant.git
 
 3. After installing the dependencies, run the `start_servers.bat` file. This will start both servers required for the application to run.
 
-make clone and installtion seaparte
